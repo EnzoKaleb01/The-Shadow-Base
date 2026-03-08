@@ -1,0 +1,99 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000;
+}
+
+#game-container {
+    width: 800px;
+    height: 800px;
+    position: relative;
+}
+
+#map {
+    position: relative;
+    width: 800px;
+    height: 800px;
+    background-image: url('mapadoojogo2.img.png');
+    background-size: cover;
+    overflow: hidden;
+}
+
+#health-bar {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    width: 200px;
+    height: 20px;
+    background-color: red;
+    border: 2px solid #FFF;
+}
+
+#health {
+    width: 100%;
+    height: 100%;
+    background-color: green;
+}
+
+#character {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background-image: url('personagemcomarma.gif.gif');
+    background-size: cover;
+}
+
+.block {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background-image: url('quadradojogo.img.png'); /* Altere para a imagem do bloco */
+    background-size: cover;
+}
+
+.enemy {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background-image: url('robo.gif.png.gif');
+    background-size: cover;
+}
+
+.enemy2 {
+    background-image: url('animalrobo.gif.png.gif'); /* Altere para a imagem do inimigo 2 */
+}
+
+.bullet {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: red;
+}
+
+/* Estilo da tela de Game Over e Missão Cumprida */
+.end-screen {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: white;
+}
+
+.end-screen img {
+    max-width: 100%;
+}
+
+/* Botões */
+button {
+    margin-top: 20px;

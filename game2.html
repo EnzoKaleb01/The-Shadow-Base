@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Shadow Base</title>
+    <link rel="stylesheet" href="jogo2.css">
+</head>
+<body>
+    <div id="map">
+        <div id="health-bar">
+            <div id="health"></div>
+        </div>
+        <div id="character"></div>
+        <div class="enemy enemy1"></div>
+        <div class="enemy enemy1"></div>
+        <div class="enemy enemy1"></div>
+        <div class="enemy enemy1"></div>
+        <div class="enemy enemy1"></div>
+        <div class="enemy enemy1"></div>
+        <div class="enemy enemy1"></div>
+        <div class="enemy enemy1"></div>
+        <div class="enemy enemy1"></div>
+        <div class="enemy enemy1"></div>
+        <div class="enemy enemy1"></div>
+        <div class="enemy enemy1"></div>
+        <div class="enemy enemy1"></div>
+        <div class="enemy enemy1"></div>
+        <div class="enemy enemy1"></div>
+        <div class="enemy enemy2"></div>
+        <div class="enemy enemy1"></div>
+        <div class="enemy enemy2"></div>
+        <div class="enemy enemy1"></div>
+        <div class="enemy enemy2"></div>
+        <div class="enemy enemy1"></div>
+        <div class="enemy enemy2"></div>
+        <div class="enemy enemy1"></div>
+        <div class="enemy enemy2"></div>
+        <div class="enemy enemy2"></div>
+        <div class="enemy enemy2"></div>
+        <div class="enemy enemy2"></div>
+        <div class="enemy enemy2"></div>
+        <div class="enemy enemy2"></div>
+        <div class="enemy enemy2"></div>
+        <div class="enemy enemy2"></div>
+        <div class="enemy enemy2"></div>
+        <div class="enemy enemy2"></div>
+        <div class="enemy enemy2"></div>
+        <div class="enemy enemy2"></div>
+        <div class="enemy enemy2"></div>
+        
+        <audio id="shoot-sound" src="audio/musicadefundofase2.mp3.mp4"></audio>
+        <audio id="enemy-shoot-sound" src="audio/audiodotiros.mp3.mpeg"></audio>
+
+        <!-- Tela de Game Over -->
+        <div id="game-over-screen" class="end-screen">
+            <img src="gameover.img%20(2).png" alt="Game Over">
+            <button id="restart-button">Recomeçar</button>
+        </div>
+
+        <!-- Tela de Missão Cumprida -->
+        <div id="mission-complete-screen" class="end-screen">
+            <img src="miss%C3%A3ocumprida.img.png" alt="Missão Cumprida">
+            <button id="next-level-button" onclick="window.location.href='game2.html'">Próxima Fase</button>
+        </div>
+
+    </div>
+    <script src="jogo2.js"></script>
+</body>
+</html>

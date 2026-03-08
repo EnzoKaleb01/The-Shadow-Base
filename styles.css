@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #000;
+    position: relative;
+}
+
+#menu {
+    text-align: center;
+    color: #fff;
+}
+
+#gameTitle {
+    max-width: 80%;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.animated-button {
+    padding: 15px 30px;
+    font-size: 22px;
+    cursor: pointer;
+    border: 2px solid #fff;
+    background: none;
+    color: #fff;
+    text-transform: uppercase;
+    transition: background 0.3s, color 0.3s, transform 0.3s;
+}
+
+.animated-button:hover {
+    background: #fff;
+    color: #000;
+    transform: scale(1.1);
+}
+
+#muteButton {
+    position: absolute;
+    top: 2apx;
+    right: 20px;
+    background: transparent;
+    border: none;
+    font-size: 24px;
+    color: #fff;
+    cursor: pointer;
+}
+body {
+    margin: 0;
+    padding: 0;
+    background: url('imagemdefundo.img%20(3).jpg') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
